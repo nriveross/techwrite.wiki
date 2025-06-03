@@ -14,4 +14,4 @@ Here is my text.
 
 Thank you!
 
-[Contact me](mailto:nicolas.riveros31@gmail.com?subject=Portfolio%20Inquiry&body=Hi%20Nicolas%2C%20I'm%20reaching%20out%20regarding%20your%20technical%20writing%20portfolio.)
+[Contact me](mailto:nicolas.riveros31@gmail.com)
