@@ -15,4 +15,4 @@ Here is my text.
 Thank you!
 
 Contact me!
-[nicolas.riveros31@gmail.com](mailto:nicolas.riveros31@gmail.com?subject=Documentation%20Inquiry&body=Hi%20Nicolas%2C%20I%20have%20a%20question%20about%20your%20technical%20documentation.)
+[nicolas.riveros31@gmail.com](mailto:nicolas.riveros31@gmail.com?subject=I%20want%20to%20know%20more%20about%20you&body=Hi%20Nicolas%2C%20I'm%20interested%20in%20learning%20more%20about%20you%20and%20your%20work.)
