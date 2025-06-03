@@ -14,4 +14,5 @@ Here is my text.
 
 Thank you!
 
-[Contact me](mailto:nicolas.riveros31@gmail.com)
+Contact me!
+[nicolas.riveros31@gmail.com](mailto:nicolas.riveros31@gmail.com)
